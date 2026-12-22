@@ -1,6 +1,6 @@
 # New Year Countdown
 
-## 1.
+## 1. Before using this program
 - This program counts how long it will take until the next year.[^1]
 - When the next year comes, it shows 'Happy New Year'.
 
